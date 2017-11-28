@@ -14,7 +14,7 @@ Malgré tout vous trouverez la méthode d'installation [ici](http://tom.loria.fr
 
 Pour obtenir la branche expérimental TOM il suffit de lancer : 
 
-> git clone -b serverTom https://github.com/huacayacauh/LatexDragon.git
+> git clone -b serverTom https://github.com/CherifSami/LatexDragon.git
 
 Le fonctionnement est le même que celui du serveur classique pour le lancer : 
 
