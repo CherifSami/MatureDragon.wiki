@@ -63,7 +63,6 @@ Pour plus d'information consulter la documentation d'[electron](https://github.c
 
 Vous avez aussi besoin d'une connexion a internet car MathJax est récupéré sur un CDN.
 
-Aprés avoir fais tout c'est la cammande, il faut lancer le serveur et revenir lancer le client
 
 > `./node_modules/.bin/electron .`
 
