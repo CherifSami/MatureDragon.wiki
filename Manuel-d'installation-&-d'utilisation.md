@@ -1,3 +1,31 @@
+# Installation du serveur
+
+Cloner le dépôt :
+
+`git clone -b server https://github.com/CherifSami/LatexDragon`
+
+## Compillation
+
+Compiler avec :
+>`gradle build`
+
+ou 
+
+> `./gradlew `
+
+## Lancement
+
+Lancer le serveur avec :
+
+> `gradle tomcatRunWar`
+ 
+ ou avec 
+ 
+> `gradlew tomcatRunWar`
+
+Le serveur sera lancé sur l'url `http://localhost:8080/LibreDragon` et contient aussi la documentation du serveur.
+
+
 # Installation du client
 
 Cloner le dépôt :
@@ -35,9 +63,11 @@ Pour plus d'information consulter la documentation d'[electron](https://github.c
 
 Vous avez aussi besoin d'une connexion a internet car MathJax est récupéré sur un CDN.
 
-# Installation du serveur
+Aprés avoir fais tout c'est la cammande, il faut lancer le serveur et revenir lancer le client
 
-Cloner le dépôt :
+> `./node_modules/.bin/electron .`
 
-`git clone -b server https://github.com/CherifSami/LatexDragon`
+Ou
+
+> `electron .`
 
