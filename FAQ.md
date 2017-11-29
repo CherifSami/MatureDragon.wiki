@@ -1,9 +1,5 @@
 # Qu'est-ce que LatexDragon ?
-Le projet est une application open source initialement nommée Kraken-Free-Dragon et développée en java. L’application a ensuite été reprise par l'équipe Master One Incorporate pour améliorer son interface et ses fonctionnalités. La version actuelle de l'application est nommée Latex Dragon. Le jeu permet de manipuler des équations mathématiques et les théorèmes qui y sont liés à savoir l'associativité, la factorisation et bien d’autres. L’utilisateur peut s’en servir pour résoudre des équations mathématiques et toutefois créer un ensemble de règles.
-
-# Les objectifs du projet
-
-En ce basant sur le projet [Kraken-Free-Dragon](https://github.com/pja35/Kraken-Free-Dragon) l'objectif de ce projet est de développer une interface en Latex, via MathJax, en JavaScript. Le but de ce projet est de reprendre Kraken-Free-Dragon et proposer une GUI plus travaillé que la GUI rudimentaire du projet de base.
+Le projet est une application open source initialement nommée Kraken-Free-Dragon et développée en java. L’application a ensuite été reprise par l'équipe Master One Incorporate pour améliorer son interface et ses fonctionnalités. La version actuelle de l'application est nommée Latex Dragon. Le jeu permet de manipuler des équations mathématiques et les théorèmes qui y sont liés à savoir l'associativité, la factorisation et bien d’autres. L’utilisateur peut s’en servir pour résoudre des équations mathématiques et en même temps créer ses propres règles.
 
 # Outils utilisé
 
