@@ -1,72 +1,45 @@
-# Installation du serveur
+# Serveur
 
-Cloner le dépôt :
+- Dépendances : 
+   > `jdk (8 ou 9)`
 
-`git clone -b server https://github.com/CherifSami/LatexDragon`
+   > `gradle (si vous ne voulez pas utiliser gradlew qui est fourni avec le projet)`
 
-## Compillation
+- Cloner le dossier LatexDragonServer et ce déplacer dans celui ci
 
-Compiler avec :
->`gradle build`
+- Compiler avec l'une des commandes suivantes :
+   > `./gradlew build (gradlew est fourni avec le projet)`
 
-ou 
+   > `gradle build`
 
-> `./gradlew `
+- Lancer le serveur avec l'une des commandes suivantes (selon votre choix précédant) :
+   > `./gradlew tomcatRunWar`
 
-## Lancement
+   > `gradle tomcatRunWar`
 
-Lancer le serveur avec :
-
-> `gradle tomcatRunWar`
- 
- ou avec 
- 
-> `gradlew tomcatRunWar`
-
-Le serveur sera lancé sur l'url `http://localhost:8080/LibreDragon` et contient aussi la documentation du serveur.
+##### Le serveur sera lancé sur l'url `http://localhost:8080/LibreDragon` et contient aussi la documentation du serveur.
 
 
-# Installation du client
+# Client
 
-Cloner le dépôt :
+- Dépendances :
+   > `npm (gestionaire de paquets)`
 
->`git clone -b client https://github.com/CherifSami/LatexDragon`
+   > `nodeJs`
 
+   > `electron`
 
-l'installation de nodeJs inclus le package de npm 
+- Installation des dépendances :
 
-> `sudo apt-get install python-software-properties`
+   > `sudo apt-get install python-software-properties`
 
-> `curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -`
+   > `curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -`
 
-> `sudo apt-get install -y nodejs`
+   > `sudo apt-get install -y nodejs`
 
-vous pouvez connaitre les dernières distrubutions de nodeJs sur le site officiel de [Node.js](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
+   > `npm install electron --save-dev`
 
+- Cloner le dépôt LatexDragonClient et ce déplacer dans celui ci
 
-Installation de electron :
-assurez vous bien que vous etez dans le dossier du client
-
-> `npm install electron --save-dev`
-
-### Compilation/Déploiement
-
-
-Utiliser electron-packager :
-
-> `electron-packager . LibreDragon`
-
-Pour plus d'information consulter la documentation d'[electron](https://github.com/electron/electron/tree/master/docs) et [electron-packager](https://github.com/electron-userland/electron-packager).
-
-**PS:** vous pouvez installer electron globalement avec :
-> `npm install electron -g`
-
-Vous avez aussi besoin d'une connexion a internet car MathJax est récupéré sur un CDN.
-
-
-> `./node_modules/.bin/electron .`
-
-Ou
-
-> `electron .`
-
+- Lancer l'application :
+   > `./node_modules/.bin/electron .`
