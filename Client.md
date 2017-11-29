@@ -6,7 +6,7 @@ Le client utilise le framework [electron](https://electron.atom.io) permettant d
 
 ***
 
-* [Architecture du client](https://github.com/CherifSami/LatexDragon/wiki/Architecture-du-client)
-* [Architecture client/serveur](https://github.com/CherifSami/LatexDragon/wiki/Architecture-client-serveur)
-* [Explication des fonctionnalités](https://github.com/CherifSami/LatexDragon/wiki/Explication-des-fonctionnalités)
-* [Continuer le développement, par où commencer ?](https://github.com/CherifSami/LatexDragon/wiki/Développement-du-client)
+* [Architecture du client](https://github.com/CherifSami/MatureDragon/wiki/Architecture-du-client)
+* [Architecture client/serveur](https://github.com/CherifSami/MatureDragon/wiki/Architecture-client-serveur)
+* [Explication des fonctionnalités](https://github.com/CherifSami/MatureDragon/wiki/Explication-des-fonctionnalités)
+* [Continuer le développement, par où commencer ?](https://github.com/CherifSami/MatureDragon/wiki/Développement-du-client)
