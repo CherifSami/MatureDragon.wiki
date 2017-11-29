@@ -2,7 +2,7 @@
 ### (aussi appelé LibreDragon)
 
 * [Qu'est-ce que LatexDragon ?](https://github.com/CherifSami/MatureDragon/wiki/FAQ)
-* [Manuel d'installation](https://github.com/CherifSami/MatureDragon/wiki/Manuel-d'installation-&-d'utilisation)
+* [Manuel d'installation](https://github.com/CherifSami/MatureDragon/wiki/Manuel-d'installation)
 * [Client](https://github.com/CherifSami/MatureDragon/wiki/Client)
 * [API LatexDragon](https://github.com/CherifSami/MatureDragon/wiki/API-LatexDragon)
 * [Backend](https://github.com/CherifSami/MatureDragon/wiki/Backend)
